@@ -1,5 +1,7 @@
 # Symbolic Regression and Equation Discovery
 
+Many equations can fit the same observations. The methods below differ in the expressions they allow, how they search and how they balance fit against complexity. Evaluation can test prediction on new inputs or recovery of a known equation.
+
 ## Search space and discovery targets
 
 - **Expression discovery** - Symbolic regression searches mathematical expressions as well as coefficients. SRBench separates predictive accuracy, expression complexity and exact recovery; a compact accurate formula need not be the generating equation. [La Cava et al. 2021](<https://arxiv.org/abs/2107.14351> "Contemporary Symbolic Regression Methods and their Relative Performance; NeurIPS").
